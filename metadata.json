@@ -1,0 +1,7 @@
+{
+  "name": "EcoCollect",
+  "description": "Smart waste management and recycling platform connecting households and businesses with eco-friendly disposal services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
